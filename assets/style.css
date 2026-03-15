@@ -1,0 +1,74 @@
+:root {
+    --primary-color: #7e1aa5;
+    --bg-color: #d3d2d2;
+    --progress-color: #ff0000;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-color);
+
+}
+
+input {
+    border: none !important;
+    border-radius: 0px;
+    font-size: 22px;
+    padding-left: 0px !important;
+    font-weight: bold !important;
+
+
+}
+
+.password-box svg{
+    display: none;
+    height: 100%;
+    bottom: 0px;
+    right: 0px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+
+input:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none;
+}
+
+
+label {
+    left: 0px;
+    bottom: 0px;
+    transition: 0.5s ease;
+    font-size: 20px;
+}
+
+input:focus {
+    border: 1px solid white !important;
+    border-bottom: 5px solid var(--primary-color) !important;
+}
+
+.password-pattern>ul{
+    list-style: none;
+
+}
+
+.password-pattern {
+    text-transform: capitalize;
+}
+.password-pattern{
+    background-color: whitesmoke
+    
+}
